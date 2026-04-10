@@ -1,0 +1,17 @@
+spec_version: "0.1.0"
+name: varshith-ai-agent
+version: 0.1.0
+description: "AI agent for coding practice, interview preparation, and study planning"
+
+model:
+  preferred: claude-sonnet-4-5-20250929
+
+skills:
+  - coding-practice
+  - interview-simulation
+  - study-planner
+
+tags:
+  - hackathon
+  - education
+  - ai
